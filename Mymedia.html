@@ -1,63 +1,98 @@
 <!DOCTYPE html>
-<html lang="eng" >
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <title> My media</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Music, videos, and learning interests of Samuel Firegedil.">
+    <title>Media &amp; Interests | Samuel Firegedil</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-    <h1>My Media & Interests</h1>
-        <p>The music I enjoy, the videos I watch, and the things I love learning.</p>
-                <a href="index.html">Home</a>  |
-                <a href="About.html">About me</a>  |
-                <a href="Skills.html">Skills & Eduaction</a>  |
-                <a href="Projects.html">Projects &Achievements</a>  |
-                <a href="Mymedia.html">My Media & Intereset</a>  |
-                <a href="Contact.html">Contact me</a>
-        <h2>My Favourite Music</h2>
-            <p>Music can help me relax, focus, and enjoy my free time. Here is an example of how to add audio to a web page.</p>
-                <audio controls>
-                    <source src="C:\Users\yosee\Music\1.youtube\2.audio\2.music_bg\phonk\MONTAGEM URANIUM (Slowed) - SUKA. (youtube).mp3" type="audio/mp3">
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="nav__brand" href="index.html">Samuel F.</a>
+            <div class="nav__links">
+                <a class="nav__link" href="index.html">Home</a>
+                <a class="nav__link" href="About.html">About</a>
+                <a class="nav__link" href="Skills.html">Skills</a>
+                <a class="nav__link" href="Projects.html">Projects</a>
+                <a class="nav__link nav__link--active" href="Mymedia.html" aria-current="page">Media</a>
+                <a class="nav__link" href="Contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page">
+        <header class="page-header">
+            <p class="eyebrow">What I enjoy</p>
+            <h1>My Media &amp; Interests</h1>
+            <p>The music I enjoy, the videos I watch, and the things I love learning.</p>
+        </header>
+
+        <div class="content-stack">
+            <section class="panel" aria-labelledby="music-heading">
+                <h2 id="music-heading">My Favourite Music</h2>
+                <p>Music can help me relax, focus, and enjoy my free time. Here is an example of how to add audio to a web page.</p>
+                <audio class="media-player" controls>
+                    <source src="C:\Users\yosee\Music\1.youtube\2.audio\2.music_bg\phonk\MONTAGEM URANIUM (Slowed) - SUKA. (youtube).mp3" type="audio/mpeg">
+                    Your browser does not support audio playback.
                 </audio>
-        <h2>My Favourite Videos</h2>
-                <h3> a video from My Collection</h3>
-               <video controls>
+            </section>
+
+            <section class="panel" aria-labelledby="video-heading">
+                <h2 id="video-heading">My Favourite Videos</h2>
+                <h3>A Video from My Collection</h3>
+                <video class="media-player" controls>
                     <source src="file:///C:/Users/yosee/Downloads/0001.mp4" type="video/mp4">
+                    Your browser does not support video playback.
                 </video>
-        <h2>Learn from YouTube</h2>
+            </section>
+
+            <section class="panel" aria-labelledby="learning-video-heading">
+                <h2 id="learning-video-heading">Learn from YouTube</h2>
                 <p>I use online videos to learn new skills and explore ideas. The embedded video below is an example.</p>
-                <iframe width="560" height="315" 
-                    src="https://www.youtube.com/embed/qz0aGYrrlhU" 
-                    title="YouTube video player" 
-                    frameborder="0" 
-                    allowfullscreen>
-                </iframe>
-        <h2>Topics I Enjoy Exploring</h2>
-                    <ul>
-                        <li>Technology
-                            <ul>
-                                <li>Web development</li>
-                                <li>Software engineering</li>
-                            </ul>
-                        </li>
-                        <li>Personal development
-                            <ul>
-                                <li>Communication</li>
-                                <li>Leadership</li>
-                            </ul>
-                        </li>
-                        <li>Other interests
-                            <ul>
-                                <li>Traveling.</li>
-                                <li>Adapting a new skill</li>
-                            </ul>
-                        </li>
-                    </ul>
-        <h2>Useful Learning Resources</h2>
-            <p>These websites help me explore web technologies:</p>
-                <a href="https://www.freecodecamp.org/">freecodecamp</a>
-                <p>© 2026 Samuel Firegedil. Personal website.</p>
-                <p> Stay curious. Keep learning.</p>
+                <div class="embed-frame">
+                    <iframe src="https://www.youtube.com/embed/qz0aGYrrlhU" title="HTML tutorial on YouTube" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+            </section>
+
+            <section class="panel" aria-labelledby="topics-heading">
+                <h2 id="topics-heading">Topics I Enjoy Exploring</h2>
+                <ul class="list">
+                    <li>Technology
+                        <ul>
+                            <li>Web development</li>
+                            <li>Software engineering</li>
+                        </ul>
+                    </li>
+                    <li>Personal development
+                        <ul>
+                            <li>Communication</li>
+                            <li>Leadership</li>
+                        </ul>
+                    </li>
+                    <li>Other interests
+                        <ul>
+                            <li>Traveling</li>
+                            <li>Adapting a new skill</li>
+                        </ul>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="panel" aria-labelledby="resources-heading">
+                <h2 id="resources-heading">Useful Learning Resources</h2>
+                <p>These websites help me explore web technologies:</p>
+                <a class="text-link" href="https://www.freecodecamp.org/">freeCodeCamp</a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>&copy; 2026 Samuel Firegedil. Personal website.</p>
+            <p>Stay curious. Keep learning.</p>
+        </div>
+    </footer>
 </body>
+</html>
