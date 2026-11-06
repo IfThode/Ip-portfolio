@@ -1,123 +1,137 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
+    <meta name="description" content="Get in touch with Samuel Firegedil.">
+    <title>Contact | Samuel Firegedil</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="nav__brand" href="index.html">Samuel F.</a>
+            <div class="nav__links">
+                <a class="nav__link" href="index.html">Home</a>
+                <a class="nav__link" href="About.html">About</a>
+                <a class="nav__link" href="Skills.html">Skills</a>
+                <a class="nav__link" href="Projects.html">Projects</a>
+                <a class="nav__link" href="Mymedia.html">Media</a>
+                <a class="nav__link nav__link--active" href="Contact.html" aria-current="page">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-    <h1>Contact Me</h1>
-    <p>I welcome questions, ideas, feedback, and opportunities to connect.</p>
+    <main class="container page">
+        <header class="page-header">
+            <p class="eyebrow">Let's connect</p>
+            <h1>Contact Me</h1>
+            <p>I welcome questions, ideas, feedback, and opportunities to connect.</p>
+        </header>
 
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="About.html">About Me</a> |
-        <a href="Skills.html">Skills &amp; Education</a> |
-        <a href="Projects.html">Projects &amp; Achievements</a> |
-        <a href="Mymedia.html">My Media &amp; Interests</a> |
-        <a href="Contact.html">Contact Me</a>
-    </nav>
+        <div class="section-grid contact-layout">
+            <section class="panel" aria-labelledby="contact-details-heading">
+                <h2 id="contact-details-heading">Contact Information</h2>
+                <address class="contact-details">
+                    <p><strong>Email</strong><br><a class="text-link" href="mailto:abiyafikre@gmail.com">abiyafikre@gmail.com</a></p>
+                    <p><strong>Website</strong><br>My Personal Website</p>
+                </address>
+                <h2>Other Ways to Connect</h2>
+                <p>You can also connect with me through professional networks or other platforms.</p>
+                <ul class="list">
+                    <li><a class="text-link" href="https://github.com/">GitHub</a></li>
+                </ul>
+            </section>
 
-    <h2>Contact Information</h2>
-    <p>
-        <em>Email:</em>
-        <a href="mailto:abiyafikre@gmail.com">abiyafikre@gmail.com</a>
-    </p>
-    <p><em>Website:</em> My Personal Website</p>
+            <section class="panel" aria-labelledby="message-heading">
+                <h2 id="message-heading">Send Me a Message</h2>
+                <form class="contact-form" action="mailto:abiyafikre@gmail.com" method="post" enctype="text/plain">
+                    <fieldset class="form-fieldset">
+                        <legend>Personal Information</legend>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="fullname">Full Name</label>
+                                <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" autocomplete="tel">
+                            </div>
+                            <div class="form-field">
+                                <label for="website">Your Website</label>
+                                <input type="url" id="website" name="website" autocomplete="url">
+                            </div>
+                        </div>
+                    </fieldset>
 
-    <h2>Send Me a Message</h2>
+                    <fieldset class="form-fieldset">
+                        <legend>Message Details</legend>
+                        <div class="form-field">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <optgroup label="Frontend">
+                                    <option value="HTML">HTML</option>
+                                    <option value="CSS">CSS</option>
+                                    <option value="JavaScript">JavaScript</option>
+                                </optgroup>
+                                <optgroup label="Backend">
+                                    <option value="Programming">Programming</option>
+                                    <option value="Database">Database</option>
+                                </optgroup>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <fieldset class="choice-group">
+                            <legend>How did you find my website?</legend>
+                            <label class="choice"><input type="radio" name="source" value="Search Engine" required> Search Engine</label>
+                            <label class="choice"><input type="radio" name="source" value="Social Media"> Social Media</label>
+                            <label class="choice"><input type="radio" name="source" value="Friend or Colleague"> Friend or Colleague</label>
+                        </fieldset>
+                        <div class="form-field">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+                    </fieldset>
 
-    <form action="mailto:abiyafikre@gmail.com" method="post" enctype="text/plain">
+                    <fieldset class="form-fieldset">
+                        <legend>Optional Information</legend>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="contactdate">Preferred Contact Date</label>
+                                <input type="date" id="contactdate" name="contactdate">
+                            </div>
+                            <div class="form-field">
+                                <label for="color">Choose a Favourite Color</label>
+                                <input type="color" id="color" name="color">
+                            </div>
+                            <div class="form-field">
+                                <label for="rating">Rate My Website (1–10)</label>
+                                <input type="number" id="rating" name="rating" min="1" max="10">
+                            </div>
+                        </div>
+                        <label class="choice"><input type="checkbox" id="reply" name="reply" value="Yes"> I would like a reply to my message.</label>
+                    </fieldset>
 
-        <fieldset>
-            <legend>Personal Information</legend>
+                    <div class="button-row form-actions">
+                        <button class="button" type="submit">Send Message</button>
+                        <button class="button button--secondary" type="reset">Clear Form</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
 
-            <label for="fullname">Full Name:</label><br>
-            <input type="text" id="fullname" name="fullname" required><br><br>
-
-            <label for="email">Email Address:</label><br>
-            <input type="email" id="email" name="email" required><br><br>
-
-            <label for="phone">Phone Number:</label><br>
-            <input type="tel" id="phone" name="phone"><br><br>
-
-            <label for="website">Your Website:</label><br>
-            <input type="url" id="website" name="website">
-        </fieldset>
-
-        <br>
-
-        <fieldset>
-            <legend>Message Details</legend>
-
-            <label for="subject">Subject:</label><br>
-            <select id="subject" name="subject" required>
-                <option value="">-- Select a Subject --</option>
-                <optgroup label="Frontend">
-                    <option value="HTML">HTML</option>
-                    <option value="CSS">CSS</option>
-                    <option value="JavaScript">JavaScript</option>
-                </optgroup>
-                <optgroup label="Backend">
-                    <option value="Programming">Programming</option>
-                    <option value="Database">Database</option>
-                </optgroup>
-                <option value="Other">Other</option>
-            </select>
-            <br><br>
-
-            <p>How did you find my website?</p>
-
-            <input type="radio" id="search" name="source" value="Search Engine" required>
-            <label for="search">Search Engine</label><br>
-
-            <input type="radio" id="social" name="source" value="Social Media">
-            <label for="social">Social Media</label><br>
-
-            <input type="radio" id="friend" name="source" value="Friend or Colleague">
-            <label for="friend">Friend or Colleague</label><br><br>
-
-            <label for="message">Your Message:</label><br>
-            <textarea id="message" name="message" rows="6" cols="40" required></textarea>
-        </fieldset>
-
-        <br>
-
-        <fieldset>
-            <legend>Optional Information</legend>
-
-            <label for="contactdate">Preferred Contact Date:</label><br>
-            <input type="date" id="contactdate" name="contactdate"><br><br>
-
-            <label for="color">Choose a Favourite Color:</label><br>
-            <input type="color" id="color" name="color"><br><br>
-
-            <label for="rating">Rate My Website (1–10):</label><br>
-            <input type="number" id="rating" name="rating" min="1" max="10"><br><br>
-
-            <input type="checkbox" id="reply" name="reply" value="Yes">
-            <label for="reply">I would like a reply to my message.</label>
-        </fieldset>
-
-        <br>
-
-        <button type="submit">Send Message</button>
-        <button type="reset">Clear Form</button>
-
-    </form>
-
-    <h2>Other Ways to Connect</h2>
-    <p>You can also connect with me through professional networks or other platforms.</p>
-
-    <ul>
-        <li><a href="https://github.com/">GitHub</a></li>
-    </ul>
-
-    <p>&copy; 2026 Samuel Firegedil. Personal website.</p>
-    <p>Thank you for visiting my website.</p>
-    <a href="index.html">Return to Home</a>
-
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>&copy; 2026 Samuel Firegedil. Personal website.</p>
+            <p>Thank you for visiting my website.</p>
+            <a class="text-link" href="index.html">Return to Home</a>
+        </div>
+    </footer>
 </body>
 </html>
