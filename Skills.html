@@ -2,95 +2,140 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>About Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills &amp; Education | Samuel Firegedil</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="nav__brand" href="index.html">Samuel F.</a>
+            <div class="nav__links">
+                <a class="nav__link" href="index.html">Home</a>
+                <a class="nav__link" href="About.html">About</a>
+                <a class="nav__link nav__link--active" href="Skills.html" aria-current="page">Skills</a>
+                <a class="nav__link" href="Projects.html">Projects</a>
+                <a class="nav__link" href="Mymedia.html">Media</a>
+                <a class="nav__link" href="Contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-    <h1>My Skills & Education
-    </h1>
-    <p>What I have learned and what I am learning next.</p>
-                <a href="index.html">Home</a>  |
-                <a href="About.html">About me</a>  |
-                <a href="Skills.html">Skills & Eduaction</a>  |
-                <a href="Projects.html">Projects &Achievements</a>  |
-                <a href="Mymedia.html">My Media & Intereset</a>  |
-                <a href="Contact.html">Contact me</a>
-        <h2>My Education</h2>
-        <div>
-            <P style ="text-align:center" >My Educational Background</P>
-        <table border="1">
-            <thead>
-            <tr>
-                <th>Period</th>
-                <th>Institution</th>
-                <th>Qualification</th>
-            </tr>
-            </thead>
-            <thead>
-            <tr>
-                <td>2026-present</td>
-                <td>AASTU</td>
-                <td>Undergraduate</td>
-            </tr>
-            </thead>
-            <thead>
-            <tr>
-                <td>2021-2023</td>
-                <td>HMM School</td>
-                <td>Secondary Eduaction</td>
-            </tr>
-            </thead>
-        </table>
-        <h2>My Technical Skills</h2>
-            <P>Skills I am Developing</P>
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Skill</th>
-                        <th>Current Level</th>
-                        <th>Learning Status</th>
-                    </tr>
-                    <tr>
-                        <td>
-                            HTML
-                        </td>
-                        <td>Beginner</td>
-                        <td>Learning</td>
-                    </tr>
-                    <tr>
-                        <td>Computer Skills</td>
-                        <td>Intermideate</td>
-                        <td>Practicing</td>
-                    </tr>
-                </thead>
+    <main class="container page">
+        <header class="page-header">
+            <p class="eyebrow">Knowledge and growth</p>
+            <h1>Skills &amp; Education</h1>
+            <p>What I have learned and what I am learning next.</p>
+        </header>
 
-            </table>
-        </div>
-        <h2>My Learning Progress:</h2>
-        <p>HTML learning progress:</p>
-            <progress value="20" max="100"></progress> 20%
-        <P>Confidence in computer skills:</P>
-            <meter value="5" min="0" max="10"></meter>5 out 10
-        <h2>What I Am Learning</h2>
-            <h3><strong>HTML</strong></h3>
-            <p>The markup language I use to structure web pages.</p>
-            <h3><strong>Problem Solving</strong></h3>
-        <h2>My Learning Plan</h2>
+        <section class="panel" aria-labelledby="education-heading">
+            <h2 id="education-heading">My Education</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Period</th>
+                            <th scope="col">Institution</th>
+                            <th scope="col">Qualification</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2026-present</td>
+                            <td>AASTU</td>
+                            <td>Undergraduate</td>
+                        </tr>
+                        <tr>
+                            <td>2021-2023</td>
+                            <td>HMM School</td>
+                            <td>Secondary Education</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
 
+        <section class="panel" aria-labelledby="technical-heading">
+            <h2 id="technical-heading">My Technical Skills</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Current Level</th>
+                            <th scope="col">Learning Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML</td>
+                            <td>Beginner</td>
+                            <td>Learning</td>
+                        </tr>
+                        <tr>
+                            <td>Computer Skills</td>
+                            <td>Intermediate</td>
+                            <td>Practicing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section-grid">
+            <article class="panel">
+                <h2>Learning Progress</h2>
+                <div class="progress-item">
+                    <label for="html-progress">HTML learning progress</label>
+                    <progress id="html-progress" value="20" max="100">20%</progress>
+                    <span>20%</span>
+                </div>
+                <div class="progress-item">
+                    <label for="computer-meter">Confidence in computer skills</label>
+                    <meter id="computer-meter" value="5" min="0" max="10">5 out of 10</meter>
+                    <span>5 out of 10</span>
+                </div>
+            </article>
+
+            <article class="panel">
+                <h2>What I Am Learning</h2>
+                <h3>HTML</h3>
+                <p>The markup language I use to structure web pages.</p>
+                <h3>Problem Solving</h3>
+                <p>Building the reasoning skills needed to create reliable solutions.</p>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>My Learning Plan</h2>
             <details>
                 <summary>Building Personal Projects</summary>
-                <summary>I want to learn django framework</summary>
-                <summary>Strategic learning through paid course</summary>
+                <p>Create practical projects to apply new concepts.</p>
             </details>
-            <h3>Useful Learning Resources</h3>
-                <a href="https://www.freecodecamp.org/">freecodecamp</a>
-                <a href="https://www.theodinproject.com">theodinproject</a>
-            <p>© Samuel Firegedil. Personal website</p>
-            <a href="Contact.html">contact me</a><br>
-            <a href="index.html">Return to home</a>
-            
+            <details>
+                <summary>Learn the Django Framework</summary>
+                <p>Explore backend development and database-backed websites.</p>
+            </details>
+            <details>
+                <summary>Pursue Strategic Learning</summary>
+                <p>Consider structured paid courses for deeper instruction.</p>
+            </details>
+        </section>
 
- 
+        <section class="panel">
+            <h2>Useful Learning Resources</h2>
+            <div class="button-row">
+                <a class="button button--secondary" href="https://www.freecodecamp.org/">freeCodeCamp</a>
+                <a class="button button--secondary" href="https://www.theodinproject.com/">The Odin Project</a>
+            </div>
+        </section>
+    </main>
 
-            
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>&copy; 2026 Samuel Firegedil. Personal website.</p>
+            <a class="text-link" href="Contact.html">Contact me</a>
+        </div>
+    </footer>
 </body>
+</html>
