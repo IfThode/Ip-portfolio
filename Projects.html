@@ -2,44 +2,94 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects and achievements by Samuel Firegedil.">
+    <title>Projects &amp; Achievements | Samuel Firegedil</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>My Projects and Achievements</h1>
-        <p>A record of what I create, practise, and accomplish.</p>
-                <a href="index.html">Home</a>  |
-                <a href="About.html">About me</a>  |
-                <a href="Skills.html">Skills & Eduaction</a>  |
-                <a href="Projects.html">Projects &Achievements</a>  |
-                <a href="Mymedia.html">My Media & Intereset</a>  |
-                <a href="Contact.html">Contact me</a>
-    <h2>Featured Projects</h2>
-        <h3>Project 1: My First Web Page</h3>
-            <img src="file:///C:/Users/yosee/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20150620.png">
-        <h3>Project 2: My second Web Page</h3>
-            <img src="file:///C:/Users/yosee/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20150411.png">
-        <p>This project helped me understand how HTML structures headings, paragraphs, links, and images</p>
-    <h2>What I learned</h2>
-        <ul>
-            <li>Understanding fundamentals of website</li>
-            <li>basics of django</li>
-            <li>Basics of html</li>
-        </ul>
-    <h2>Achievements</h2>
-        <li><strong>Learning Achievements:</strong>Completed my first HTML page and django framework understanding</li>
-        <li><strong>Academic Achievements:</strong>Got a good grade.</li>
-        <li><strong>Personal Achievements:</strong>Can build any website with the help of ai</li>
-    <h2>Project Files</h2>
-        <p>Visitors can use the link below to see my top repositories.</p>
-        <a href="https://github.com/samiZZZ67">my topic repositories</a>
-    <h2>My Next Goals</h2>
-        <ul>
-            <li>Build a complete website with several connected pages.</li>
-            <li>Learn CSS to improve the appearance of my website.</li>
-            <li>Learn JavaScript to make my website interactive.</li>
-        </ul>
-        <p>© 2026 Samuel Firegedil. Personal website.</p>
-        <p>Every project is an opportunity to learn something new.</p>
-        
-    
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="nav__brand" href="index.html">Samuel F.</a>
+            <div class="nav__links">
+                <a class="nav__link" href="index.html">Home</a>
+                <a class="nav__link" href="About.html">About</a>
+                <a class="nav__link" href="Skills.html">Skills</a>
+                <a class="nav__link nav__link--active" href="Projects.html" aria-current="page">Projects</a>
+                <a class="nav__link" href="Mymedia.html">Media</a>
+                <a class="nav__link" href="Contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page">
+        <header class="page-header">
+            <p class="eyebrow">Work in progress</p>
+            <h1>My Projects and Achievements</h1>
+            <p>A record of what I create, practise, and accomplish.</p>
+        </header>
+
+        <section class="panel" aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Featured Projects</h2>
+            <div class="card-grid project-grid">
+                <article class="mini-card project-card">
+                    <h3>Project 1: My First Web Page</h3>
+                    <figure class="project-figure">
+                        <img src="file:///C:/Users/yosee/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20150620.png" alt="Screenshot of my first web page">
+                        <figcaption>My first web page</figcaption>
+                    </figure>
+                </article>
+                <article class="mini-card project-card">
+                    <h3>Project 2: My Second Web Page</h3>
+                    <figure class="project-figure">
+                        <img src="file:///C:/Users/yosee/OneDrive/Pictures/Screenshots/Screenshot%202026-10-29%20150411.png" alt="Screenshot of my second web page">
+                        <figcaption>My second web page</figcaption>
+                    </figure>
+                </article>
+            </div>
+            <p>This project work helped me understand how HTML structures headings, paragraphs, links, and images.</p>
+        </section>
+
+        <section class="section-grid">
+            <article class="panel">
+                <h2>What I Learned</h2>
+                <ul class="list">
+                    <li>Understanding website fundamentals</li>
+                    <li>Basics of Django</li>
+                    <li>Basics of HTML</li>
+                </ul>
+            </article>
+            <article class="panel">
+                <h2>Achievements</h2>
+                <ul class="list">
+                    <li><strong>Learning:</strong> Completed my first HTML page and developed an understanding of the Django framework.</li>
+                    <li><strong>Academic:</strong> Earned a good grade.</li>
+                    <li><strong>Personal:</strong> Learned to build websites with the help of AI.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="panel" aria-labelledby="repositories-heading">
+            <h2 id="repositories-heading">Project Files</h2>
+            <p>Visit my repositories to see more of my work.</p>
+            <a class="text-link" href="https://github.com/samiZZZ67">My GitHub repositories</a>
+        </section>
+
+        <section class="panel" aria-labelledby="goals-heading">
+            <h2 id="goals-heading">My Next Goals</h2>
+            <ul class="list">
+                <li>Build a complete website with several connected pages.</li>
+                <li>Learn CSS to improve the appearance of my website.</li>
+                <li>Learn JavaScript to make my website interactive.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__content">
+            <p>&copy; 2026 Samuel Firegedil. Personal website.</p>
+            <p>Every project is an opportunity to learn something new.</p>
+        </div>
+    </footer>
 </body>
+</html>
